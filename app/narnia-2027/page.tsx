@@ -8,8 +8,8 @@ import OnFireForm from "@/components/onfire-form"
 
 // TODO(copy): venue, price and the daily programme are placeholders until the
 // camp team confirms them. Dates and theme are final.
-const EVENT_DATE = "28 июня – 4 июля 2027"
-const EVENT_WEEKDAY = "Понедельник – воскресенье"
+const EVENT_DATE = "20 – 26 июня 2027"
+const EVENT_WEEKDAY = "Воскресенье – суббота"
 
 const highlights = [
   {
@@ -51,7 +51,7 @@ export default function Narnia2027Page() {
       <div className="relative h-[60vh] min-h-[400px]">
         <Image
           src="/images/events/narnia-2027.svg"
-          alt="Лагерь «Возвращение Нарнии» — 28 июня – 4 июля 2027"
+          alt="Лагерь «Возвращение Нарнии» — 20 – 26 июня 2027"
           fill
           className="object-contain object-center bg-[#0b1e3a]"
           priority
@@ -124,7 +124,7 @@ export default function Narnia2027Page() {
               </div>
               <div>
                 <p className="font-medium text-gray-900"><TranslatedText text="Заезд детей" /></p>
-                <p><TranslatedText text="Понедельник, 28 июня 2027" /></p>
+                <p><TranslatedText text="Воскресенье, 20 июня 2027" /></p>
               </div>
             </div>
             <div className="flex items-start gap-3">
@@ -133,7 +133,7 @@ export default function Narnia2027Page() {
               </div>
               <div>
                 <p className="font-medium text-gray-900"><TranslatedText text="Разъезд детей" /></p>
-                <p><TranslatedText text="Воскресенье, 4 июля 2027" /></p>
+                <p><TranslatedText text="Суббота, 26 июня 2027" /></p>
               </div>
             </div>
             <div className="flex items-start gap-3">
@@ -192,7 +192,7 @@ export default function Narnia2027Page() {
               этот момент на всю жизнь.
             </p>
             <p className="text-[#B22234] font-semibold">
-              Дверь шкафа открывается 28 июня 2027 года. Мы будем ждать вашего ребёнка по ту сторону. 🦁
+              Дверь шкафа открывается 20 июня 2027 года. Мы будем ждать вашего ребёнка по ту сторону. 🦁
             </p>
           </div>
         </div>

@@ -84,7 +84,7 @@ export default function MaijasGrafsPage() {
             <div className="flex flex-wrap gap-4 text-white/90 text-sm">
               <span className="flex items-center gap-1.5">
                 <Calendar className="h-4 w-4" />
-                <TranslatedText text="22 мая 2027" />
+                <TranslatedText text="29 мая 2027" />
               </span>
               <span className="flex items-center gap-1.5">
                 <Clock className="h-4 w-4" />

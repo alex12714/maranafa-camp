@@ -44,7 +44,7 @@ export default function CampRegisterPage() {
               <TranslatedText text="Регистрация в лагерь «Возвращение Нарнии»" />
             </h1>
             <p className="text-sm text-center text-white/90 mt-1">
-              <TranslatedText text="28 июня – 4 июля 2027" /> · <TranslatedText text="Дети 9–15 лет" />
+              <TranslatedText text="20 – 26 июня 2027" /> · <TranslatedText text="Дети 9–15 лет" />
             </p>
           </CardHeader>
           <CardContent className="p-2 md:p-4">
