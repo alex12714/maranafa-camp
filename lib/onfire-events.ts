@@ -17,7 +17,7 @@ export const ONFIRE_API = process.env.ONFIRE_API_URL || "https://api2.onfire.so"
 export const MARANAFA_BUSINESS_ID =
   process.env.ONFIRE_BUSINESS_ID || "067ef803-3fce-41dc-86df-23dc1e09957f"
 export const EVENT_TIMEZONE = "Europe/Riga"
-const PUBLIC_EVENT_URL = "https://events.onfire.so/event/"
+const PUBLIC_EVENT_URL = "https://events.onfire.so/"
 const REVALIDATE_SECONDS = 300
 const TIMEOUT_MS = 4000
 
